@@ -1,10 +1,6 @@
 const gulp         = require('gulp');
 const gettext      = require('gulp-gettext');
-const jshint       = require('gulp-jshint');
-const plumber      = require('gulp-plumber');
-const rename       = require('gulp-rename');
 const sort         = require('gulp-sort');
-const uglify       = require('gulp-uglify');
 const wppot        = require('gulp-wp-pot');
 
 gulp.task('default', function() {

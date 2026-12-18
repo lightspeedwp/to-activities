@@ -11,7 +11,6 @@
 <p align="center">
   <a href="https://codeclimate.com/github/lightspeeddevelopment/to-activities/"><img src="https://codeclimate.com/github/lightspeeddevelopment/to-activities/badges/gpa.svg" alt="Code Climate"></a>
   <a href="https://scrutinizer-ci.com/g/lightspeeddevelopment/to-activities/?branch=master"><img src="https://scrutinizer-ci.com/g/lightspeeddevelopment/to-activities/badges/quality-score.png?b=master" alt="Scrutinizer"></a>
-    <a href="https://travis-ci.org/github/lightspeeddevelopment/to-activities"><img src="https://travis-ci.org/lightspeeddevelopment/to-activities.svg?branch=master" alt="Build Status"></a>
 </p>
 
 Welcome to the [LSX Tour Operator Activities extension](https://tour-operator.lsdev.biz/extensions/activities/) repository.
