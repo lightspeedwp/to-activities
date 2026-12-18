@@ -35,8 +35,7 @@
       "groupName": "gulp",
       "matchPackageNames": [
         "gulp",
-        "gulp-*",
-        "jshint"
+        "gulp-*"
       ]
     },
     {
